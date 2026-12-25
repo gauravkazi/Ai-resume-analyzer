@@ -1,4 +1,4 @@
-.dashboard-container {
+.analyze-container {
   max-width: 900px;
   margin: auto;
   padding: 30px;
@@ -7,14 +7,15 @@
   min-height: 100vh;
 }
 
-.title {
+/* TITLE */
+.analyze-title {
   text-align: center;
-  margin-bottom: 25px;
   font-size: 28px;
+  margin-bottom: 20px;
 }
 
-/* UPLOAD BOX */
-.upload-box {
+/* UPLOAD SECTION */
+.upload-section {
   display: flex;
   gap: 10px;
   justify-content: center;
@@ -26,11 +27,11 @@
   margin-bottom: 20px;
 }
 
-.upload-box input {
+.upload-section input {
   padding: 5px;
 }
 
-.upload-box button {
+.upload-section button {
   padding: 10px 15px;
   background: black;
   color: white;
@@ -39,14 +40,15 @@
   cursor: pointer;
 }
 
-.upload-box button:disabled {
+.upload-section button:disabled {
   background: gray;
   cursor: not-allowed;
 }
 
 /* ERROR */
-.error {
+.error-text {
   color: red;
+  text-align: center;
   margin-top: 10px;
 }
 
@@ -60,12 +62,11 @@
 }
 
 /* HISTORY SECTION */
-.history-section {
-  margin-top: 20px;
-}
-
-.history-section h2 {
+.history-title {
+  margin-top: 25px;
   margin-bottom: 10px;
+  font-size: 20px;
+  text-align: center;
 }
 
 /* HISTORY CARD */
@@ -77,6 +78,6 @@
   box-shadow: 0 0 10px rgba(0,0,0,0.06);
 }
 
-.history-card h4 {
-  margin-bottom: 8px;
+.history-card p {
+  margin: 5px 0;
 }

@@ -30,9 +30,8 @@ const Home = () => {
         {token ? (
           <button
             style={styles.primaryBtn}
-            onClick={() => navigate("/dashboard")}
-          >
-            Go to Dashboard
+            onClick={() => navigate("/analyze")}>
+            Go to Analyze  
           </button>
         ) : (
           <button

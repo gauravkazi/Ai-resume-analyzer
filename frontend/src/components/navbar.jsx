@@ -35,9 +35,6 @@ function Navbar() {
 
       {token && (
         <>
-          <Link to="/dashboard" style={{ color: "white" }}>
-            Dashboard
-          </Link>
           <Link to="/analyze" style={{ color: "white" }}>
             Analyze
           </Link>
