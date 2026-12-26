@@ -20,6 +20,13 @@ export const analyzeResumeController = async (req, res) => {
 
     res.status(200).json(savedAnalysis);
   } catch (error) {
+    console.error(error);
+
+    if(error.status === 429 || error.message?.includes ("429")){
+      return res.status(420).json({
+        message: "AI reached its limit. Please try again"
+      })
+    }
     res.status(500).json({ message: error.message });
   }
 };
