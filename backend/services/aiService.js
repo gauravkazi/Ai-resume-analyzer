@@ -13,6 +13,7 @@ const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
 // Retry helper: retries the Gemini call if it fails with a 503 (high demand)
 const generateWithRetry = async (modelName, prompt, retries = 3, delayMs = 2000) => {
+  const model = genAI.getGenerativeModel({model: modelName});
   for (let attempt = 1; attempt <= retries; attempt++) {
     try {
       const result = await model.generateContent(prompt);
